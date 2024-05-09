@@ -29,6 +29,26 @@
     * search-text (string) - free form text search for event title
     * cost-min (number) - lowest event cost to search for
     * cost-max (number) - highest event cost to search for
+* GET /api/events
+  * List all events for this year
+  * Query params
+    * page (number) - results page
+    * limit (number) - number of results per page
+    * min-available-tickets (number) - minimum number of available tickets
+    * event-types (comma-separated list of number) - list of event type IDs from the backend to filter for
+    * experience (comma-separated enum: none, some, expert) - experience levels to include in results
+    * age (enum: everyone, kidsonly, teen, mature, adult) - age requirements to include in results
+    * game-systems (comma-separated list of number) - list of game system IDs from the backend to include
+    * groups (comma-separated list of number) - list of group IDs from the backend to include
+    * locations (comma-separated list of number) - list of location IDs from the backend to include
+    * show-tournaments (boolean) - whether or not to show events that are part of a tournament
+    * start-time (24-hr time-formatted string HH:MM) - event start time on given day
+    * end-time (24-hr time-formatted string HH:MM) - event end time on given day
+    * min-duration (number in hours) - smallest event duration to return 
+    * max-duration (number in hours) - largest event duration to return
+    * search-text (string) - free form text search for event title
+    * cost-min (number) - lowest event cost to search for
+    * cost-max (number) - highest event cost to search for
 * GET /api/events/:eventID
   * List details for an event
   * Path params
