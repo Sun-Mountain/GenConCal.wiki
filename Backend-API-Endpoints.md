@@ -73,6 +73,7 @@
 
 * GET /api/days
   * List event days for this year
+  * Takes the same set of query parameters as /api/events (needs to show event counts based on filters)
 * GET /api/days/:dayID/time-info
   * List earliest and latest event time blocks for a day
   * Path params
