@@ -1,3 +1,5 @@
+See database schema [here](https://dbdiagram.io/d/Gencon-Calendar-Diagram-660d83fd03593b6b61184f38).
+
 ## Ingest
 
 * POST /api/data-ingests
