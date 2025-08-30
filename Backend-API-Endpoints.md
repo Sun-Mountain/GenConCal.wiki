@@ -10,7 +10,7 @@ See database schema [here](https://dbdiagram.io/d/Gencon-Calendar-Diagram-660d83
 ## Events
 
 * GET /api/events/counts/daily
-  * List count of events happening every day this year
+  * List count of events happening every day this year (or other year if specified)
   * Takes the same set of query parameters as /api/events (needs to show event counts based on filters)
 * GET /api/days/:dayID/events
   * List events on this day
@@ -35,10 +35,11 @@ See database schema [here](https://dbdiagram.io/d/Gencon-Calendar-Diagram-660d83
     * cost-min (number) - lowest event cost to search for
     * cost-max (number) - highest event cost to search for
 * GET /api/events
-  * List all events for this year
+  * List all events for this year by default, or a previous year
   * Query params
     * page (number) - results page
     * limit (number) - number of results per page
+    * year (number) - GenCon year to show events for (default current year if not provided)
     * min-available-tickets (number) - minimum number of available tickets
     * event-types (comma-separated list of number) - list of event type IDs from the backend to filter for
     * experience (comma-separated enum: none, some, expert) - experience levels to include in results
